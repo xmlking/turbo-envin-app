@@ -1,0 +1,52 @@
+{
+  "name": "turbo-envin-app",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "catalog": {
+      "dotenv": "^17.2.2",
+      "zod": "^4.1.13",
+      "typescript": "^5",
+      "next": "^16.1.1",
+      "@orpc/server": "^1.12.2",
+      "@orpc/client": "^1.12.2",
+      "@orpc/openapi": "^1.12.2",
+      "@orpc/zod": "^1.12.2",
+      "better-auth": "^1.4.9"
+    }
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:native": "turbo -F native dev",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @turbo-envin-app/db db:push",
+    "db:studio": "turbo -F @turbo-envin-app/db db:studio",
+    "db:generate": "turbo -F @turbo-envin-app/db db:generate",
+    "db:migrate": "turbo -F @turbo-envin-app/db db:migrate",
+    "db:start": "turbo -F @turbo-envin-app/db db:start",
+    "db:watch": "turbo -F @turbo-envin-app/db db:watch",
+    "db:stop": "turbo -F @turbo-envin-app/db db:stop",
+    "db:down": "turbo -F @turbo-envin-app/db db:down"
+  },
+  "dependencies": {
+    "@turbo-envin-app/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@turbo-envin-app/config": "workspace:*",
+    "@types/node": "^22.13.14",
+    "oxfmt": "latest",
+    "oxlint": "latest",
+    "turbo": "^2.6.3",
+    "typescript": "catalog:",
+    "ultracite": "7.0.11"
+  },
+  "packageManager": "bun@1.3.6"
+}

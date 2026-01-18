@@ -1,0 +1,24 @@
+{
+  "name": "@turbo-envin-app/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@turbo-envin-app/db": "workspace:*",
+    "@turbo-envin-app/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@turbo-envin-app/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

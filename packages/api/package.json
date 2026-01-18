@@ -1,0 +1,29 @@
+{
+  "name": "@turbo-envin-app/api",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@orpc/client": "catalog:",
+    "@orpc/openapi": "catalog:",
+    "@orpc/server": "catalog:",
+    "@orpc/zod": "catalog:",
+    "@turbo-envin-app/auth": "workspace:*",
+    "@turbo-envin-app/db": "workspace:*",
+    "@turbo-envin-app/env": "workspace:*",
+    "dotenv": "catalog:",
+    "next": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@turbo-envin-app/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
