@@ -1,15 +1,17 @@
 {
-  "name": "@turbo-envin-app/db",
+  "name": "@repo/db",
   "type": "module",
   "exports": {
     ".": {
       "default": "./src/index.ts"
     },
+    "./env.config": "./env.config.ts",
     "./*": {
       "default": "./src/*.ts"
     }
   },
   "scripts": {
+    "env": "bunx @envin/cli@1.1.14-canary.7e6993c dev -e . ../..",
     "db:push": "drizzle-kit push",
     "db:generate": "drizzle-kit generate",
     "db:studio": "drizzle-kit studio",
@@ -20,16 +22,15 @@
     "db:down": "docker compose down"
   },
   "dependencies": {
-    "@turbo-envin-app/env": "workspace:*",
-    "dotenv": "catalog:",
-    "drizzle-orm": "^0.45.1",
-    "pg": "^8.17.1",
+    "@repo/utils": "workspace:*",
+    "drizzle-orm": "0.45.1",
+    "envin": "catalog:",
+    "pg": "8.17.1",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@turbo-envin-app/config": "workspace:*",
-    "@types/pg": "^8.16.0",
-    "drizzle-kit": "^0.31.8",
+    "@types/pg": "8.16.0",
+    "drizzle-kit": "0.31.8",
     "typescript": "catalog:"
   }
 }

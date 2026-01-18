@@ -1,6 +1,6 @@
 {
   "$schema": "https://turbo.build/schema.json",
-  "ui": "tui",
+  "ui": "stream",
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
@@ -43,6 +43,18 @@
     },
     "db:down": {
       "cache": false
-    }
+    },
+    "env": {
+      "cache": false,
+      "persistent": true
+    },
+    "env-cascade": {
+      "cache": false,
+      "persistent": true
+    },
+    "//#ci": {},
+    "//#check": {},
+    "//#fix": {},
+    "//#fix:unsafe": {}
   }
 }

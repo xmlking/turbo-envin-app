@@ -1,18 +1,20 @@
+import type { NextConfig } from "next";
+
 import { createMDX } from "fumadocs-mdx/next";
 
+import "./env.config";
 const withMDX = createMDX();
 
-/** @type {import('next').NextConfig} */
-const config = {
+const nextConfig: NextConfig = {
   reactStrictMode: true,
   async rewrites() {
     return [
       {
-        source: "/docs/:path*.mdx",
         destination: "/llms.mdx/docs/:path*",
+        source: "/docs/:path*.mdx",
       },
     ];
   },
 };
 
-export default withMDX(config);
+export default withMDX(nextConfig);

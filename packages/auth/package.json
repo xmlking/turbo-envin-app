@@ -1,5 +1,5 @@
 {
-  "name": "@turbo-envin-app/auth",
+  "name": "@repo/auth",
   "type": "module",
   "exports": {
     ".": {
@@ -9,16 +9,17 @@
       "default": "./src/*.ts"
     }
   },
-  "scripts": {},
+  "scripts": {
+    "env": "bunx @envin/cli@1.1.14-canary.7e6993c dev -e . ../.."
+  },
   "dependencies": {
-    "@turbo-envin-app/db": "workspace:*",
-    "@turbo-envin-app/env": "workspace:*",
+    "@repo/db": "workspace:*",
+    "@repo/utils": "workspace:*",
     "better-auth": "catalog:",
-    "dotenv": "catalog:",
+    "envin": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@turbo-envin-app/config": "workspace:*",
     "typescript": "catalog:"
   }
 }

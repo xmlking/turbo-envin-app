@@ -1,9 +1,10 @@
-import { db } from "@turbo-envin-app/db";
-import * as schema from "@turbo-envin-app/db/schema/auth";
-import { env } from "@turbo-envin-app/env/server";
+import { db } from "@repo/db";
+import * as schema from "@repo/db/schema/auth";
 import { betterAuth } from "better-auth";
 import { drizzleAdapter } from "better-auth/adapters/drizzle";
 import { nextCookies } from "better-auth/next-js";
+
+import env from "../env.config";
 
 export const auth = betterAuth({
   database: drizzleAdapter(db, {
@@ -11,9 +12,9 @@ export const auth = betterAuth({
 
     schema: schema,
   }),
-  trustedOrigins: [env.CORS_ORIGIN],
   emailAndPassword: {
     enabled: true,
   },
   plugins: [nextCookies()],
+  trustedOrigins: [env.CORS_ORIGIN],
 });

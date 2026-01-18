@@ -1,4 +1,4 @@
-import { auth } from "@turbo-envin-app/auth";
+import { auth } from "@repo/auth";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 

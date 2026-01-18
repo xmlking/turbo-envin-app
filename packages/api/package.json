@@ -1,5 +1,5 @@
 {
-  "name": "@turbo-envin-app/api",
+  "name": "@repo/api",
   "type": "module",
   "exports": {
     ".": {
@@ -9,21 +9,22 @@
       "default": "./src/*.ts"
     }
   },
-  "scripts": {},
+  "scripts": {
+    "env": "bunx @envin/cli@1.1.14-canary.7e6993c dev -e . ../.."
+  },
   "dependencies": {
     "@orpc/client": "catalog:",
     "@orpc/openapi": "catalog:",
     "@orpc/server": "catalog:",
     "@orpc/zod": "catalog:",
-    "@turbo-envin-app/auth": "workspace:*",
-    "@turbo-envin-app/db": "workspace:*",
-    "@turbo-envin-app/env": "workspace:*",
-    "dotenv": "catalog:",
+    "@repo/auth": "workspace:*",
+    "@repo/db": "workspace:*",
+    "@repo/utils": "workspace:*",
+    "envin": "catalog:",
     "next": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@turbo-envin-app/config": "workspace:*",
     "typescript": "catalog:"
   }
 }

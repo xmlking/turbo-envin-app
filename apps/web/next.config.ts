@@ -1,9 +1,9 @@
-import "@turbo-envin-app/env/web";
 import type { NextConfig } from "next";
 
+import "./env.config";
 const nextConfig: NextConfig = {
-  typedRoutes: true,
   reactCompiler: true,
+  typedRoutes: true,
 };
 
 export default nextConfig;
