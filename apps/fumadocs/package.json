@@ -5,9 +5,9 @@
   "scripts": {
     "env": "bunx @envin/cli@1.1.14-canary.7e6993c dev -e . ../..",
     "env-cascade": "bunx @envin/cli@1.1.14-canary.7e6993c dev --cascade",
-    "build": "next build",
-    "dev": "next dev --port=4000",
-    "start": "next start",
+    "build": "dotenv-run -v -- next build",
+    "dev": "dotenv-run -v -- next dev",
+    "start": "dotenv-run -v -- next start",
     "types:check": "fumadocs-mdx && next typegen && tsc --noEmit",
     "postinstall": "fumadocs-mdx"
   },

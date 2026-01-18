@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "env": "bunx @envin/cli@1.1.14-canary.7e6993c dev -e . ../..",
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start"
+    "env-cascade": "bunx @envin/cli@1.1.14-canary.7e6993c dev --cascade",
+    "dev": "dotenv-run -v -- next dev",
+    "build": "dotenv-run -v -- next build",
+    "start": "dotenv-run -v -- next start"
   },
   "dependencies": {
     "@base-ui/react": "^1.0.0",
