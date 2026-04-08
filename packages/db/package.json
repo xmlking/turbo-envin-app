@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@repo/utils": "workspace:*",
-    "drizzle-orm": "0.45.1",
+    "drizzle-orm": "0.45.2",
     "envin": "catalog:",
     "pg": "8.17.1",
     "zod": "catalog:"
